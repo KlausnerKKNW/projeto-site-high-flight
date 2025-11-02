@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - High Flight English School</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="{% url 'index' %}" class="logo">
+                <div class="logo-image-wrapper">
+                    <img src="{% static 'img/logo.png' %}" alt="Logo" class="logo-img">
+                </div>
+                <span class="logo-text">High Flight<br>English School</span>
+            </a>
+            
+            <nav class="nav-menu">
+                <button class="menu-close">&times;</button>
+                <ul>
+                    <li><a href="{% url 'index' %}">Início</a></li>
+                    <li><a href="{% url 'cursos' %}">Cursos</a></li>
+                    <li><a href="{% url 'sobrenos' %}">Sobre Nós</a></li>
+                    <li><a href="{% url 'matricula' %}">Matrícula</a></li>
+                    <li><a href="{% url 'admin' %}" class="active">Administração</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-right">
+                <a href="{% url 'index' %}" class="btn btn-outline">Sair</a>
+                <button class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="admin-dashboard">
+        <div class="container">
+            <a href="{% url 'index' %}" class="admin-back-link">
+                <i class="fas fa-arrow-left"></i> Voltar
+            </a>
+            
+            <h1>Painel Administrativo</h1>
+            <p class="admin-subtitle">Gerencie matrículas, cursos e acompanhe o desempenho da escola</p>
+
+            <div class="admin-tabs">
+                <a href="{% url 'admin' %}" class="tab-item active">Visão Geral</a>
+                <a href="{% url 'admin-matriculas' %}" class="tab-item">Matrículas</a>
+                <a href="#" class="tab-item">Cursos</a>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <h4>Total de Alunos</h4>
+                        <i class="fas fa-users icon-blue"></i>
+                    </div>
+                    <div class="stat-value">100</div>
+                    <div class="stat-footer positive-change">
+                        <i class="fas fa-arrow-up"></i> +12% <span>vs mês anterior</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <h4>Matrículas Ativas</h4>
+                        <i class="fas fa-user-check icon-red"></i>
+                    </div>
+                    <div class="stat-value">23</div>
+                    <div class="stat-footer positive-change">
+                        <i class="fas fa-arrow-up"></i> +8% <span>vs mês anterior</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <h4>Receita Mensal</h4>
+                        <i class="fas fa-dollar-sign icon-green"></i>
+                    </div>
+                    <div class="stat-value">R$ 58.400</div>
+                    <div class="stat-footer positive-change">
+                        <i class="fas fa-arrow-up"></i> +12% <span>vs mês anterior</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="charts-grid">
+                <div class="chart-container">
+                    <h4>Matrículas por Mês</h4>
+                    <div class="chart-placeholder">
+                        [Gráfico de Barras]
+                    </div>
+                </div>
+                <div class="chart-container">
+                    <h4>Receita Mensal</h4>
+                    <div class="chart-placeholder">
+                        [Gráfico de Pontos]
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    
+    <footer class="footer">
+        <div class="container">
+            
+            <div class="footer-col">
+                <h4>High Flight English School</h4>
+                <p>Sua jornada para a fluência em inglês começa aqui. Voe alto com nossos cursos especializados e metodologia comprovada.</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/p/High-Flight-English-School-Fernando-Prestes-SP-100057629761181" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="https://api.whatsapp.com/send?phone=5516997489206&text=Olá%21+Tenho+interesse+nos+cursos+da+High+Flight+English+School+e+gostaria+de+mais+informações." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <ul>
+                    <li><a href="{% url 'index' %}">Início</a></li>
+                    <li><a href="{% url 'cursos' %}">Nossos Cursos</a></li>
+                    <li><a href="{% url 'sobrenos' %}">Sobre Nós</a></li>
+                    <li><a href="{% url 'matricula' %}">Matrícula</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Contato</h4>
+                <p>
+                    (11) 3000-0000<br>
+                    (11) 99999-0000<br>
+                    contato@highflight.com<br>
+                    Rua das Palmeiras, 123<br>
+                    São Paulo, SP - 01234-567
+                </p>
+                <p>
+                    <strong>Horário de Funcionamento:</strong><br>
+                    Segunda a Sexta: 8h às 21h<br>
+                    Sábado: 8h às 18h<br>
+                    Domingo: 9h às 17h
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const navMenu = document.querySelector('.nav-menu');
+        const menuToggle = document.querySelector('.menu-toggle');
+        const menuClose = document.querySelector('.menu-close');
+
+        if (menuToggle) {
+            menuToggle.addEventListener('click', () => {
+                navMenu.classList.add('active');
+            });
+        }
+
+        if (menuClose) {
+            menuClose.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        }
+    </script>
+</body>
+</html>

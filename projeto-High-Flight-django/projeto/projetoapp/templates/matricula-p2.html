@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrícula P2 - High Flight English School</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="{% url 'index' %}" class="logo">
+                <div class="logo-image-wrapper">
+                    <img src="{% static 'img/logo.png' %}" alt="Logo" class="logo-img">
+                </div>
+                <span class="logo-text">High Flight<br>English School</span>
+            </a>
+            
+            <nav class="nav-menu">
+                <button class="menu-close">&times;</button>
+                <ul>
+                    <li><a href="{% url 'index' %}">Início</a></li>
+                    <li><a href="{% url 'cursos' %}">Cursos</a></li>
+                    <li><a href="{% url 'sobrenos' %}">Sobre Nós</a></li>
+                    <li><a href="{% url 'matricula' %}" class="active">Matrícula</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-right">
+                <a href="{% url 'login' %}" class="btn btn-outline">Entrar</a>
+                <button class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="enrollment-page-p2">
+        <div class="container">
+            
+            <a href="{% url 'matricula' %}" class="admin-back-link">
+                <i class="fas fa-arrow-left"></i> Voltar
+            </a>
+
+            <div class="enrollment-layout">
+                <div class="enrollment-form-col">
+                    <h2>Formulário de Matrícula</h2>
+                    <p class="form-subtitle">Preencha todas as informações para iniciar sua jornada na High Flight English School</p>
+
+                    <div class="form-box">
+                        <h3>Dados Pessoais</h3>
+                        
+                        <form action="#" id="matricula-p2-form">
+                            
+                            <div class="form-row">
+                                <div class="form-group flex-1">
+                                    <label for="nome">Nome Completo*</label>
+                                    <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                                </div>
+                                <div class="form-group flex-1">
+                                    <label for="email">Email*</label>
+                                    <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group flex-1">
+                                    <label for="telefone">Telefone*</label>
+                                    <input type="tel" id="telefone" name="telefone" placeholder="(16) 99999-9999" required>
+                                </div>
+                                <div class="form-group flex-1">
+                                    <label for="nascimento">Data de Nascimento*</label>
+                                    <div class="input-wrapper">
+                                        <input type="text" id="nascimento" name="nascimento" placeholder="DD/MM/AAAA" required>
+                                        <i class="fas fa-calendar input-icon-right"></i>
+                                    </div>
+                                </div>
+                                <div class="form-group flex-1">
+                                    <label for="cpf">CPF*</label>
+                                    <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00" required>
+                                </div>
+                            </div>
+
+                            <div class="form-nav-footer">
+                                <button type="submit" class="btn btn-primary btn-rect">Avançar</button>
+                            </div>
+
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            
+            <div class="footer-col">
+                <h4>High Flight English School</h4>
+                <p>Sua jornada para a fluência em inglês começa aqui. Voe alto com nossos cursos especializados e metodologia comprovada.</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/p/High-Flight-English-School-Fernando-Prestes-SP-100057629761181" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="https://api.whatsapp.com/send?phone=5516997489206&text=Olá%21+Tenho+interesse+nos+cursos+da+High+Flight+English+School+e+gostaria+de+mais+informações." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <ul>
+                    <li><a href="{% url 'index' %}">Início</a></li>
+                    <li><a href="{% url 'cursos' %}">Nossos Cursos</a></li>
+                    <li><a href="{% url 'sobrenos' %}">Sobre Nós</a></li>
+                    <li><a href="{% url 'matricula' %}">Matrícula</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Contato</h4>
+                <p>
+                    (11) 3000-0000<br>
+                    (11) 99999-0000<br>
+                    contato@highflight.com<br>
+                    Rua das Palmeiras, 123<br>
+                    São Paulo, SP - 01234-567
+                </p>
+                <p>
+                    <strong>Horário de Funcionamento:</strong><br>
+                    Segunda a Sexta: 8h às 21h<br>
+                    Sábado: 8h às 18h<br>
+                    Domingo: 9h às 17h
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const navMenu = document.querySelector('.nav-menu');
+        const menuToggle = document.querySelector('.menu-toggle');
+        const menuClose = document.querySelector('.menu-close');
+
+        if (menuToggle) {
+            menuToggle.addEventListener('click', () => {
+                navMenu.classList.add('active');
+            });
+        }
+
+        if (menuClose) {
+            menuClose.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        }
+
+        const matriculaP2Form = document.getElementById('matricula-p2-form');
+        
+        matriculaP2Form.addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+            let camposInvalidos = [];
+            if (document.getElementById('nome').value === "") camposInvalidos.push('Nome Completo');
+            if (document.getElementById('email').value === "") camposInvalidos.push('Email');
+            if (document.getElementById('telefone').value === "") camposInvalidos.push('Telefone');
+            if (document.getElementById('nascimento').value === "") camposInvalidos.push('Data de Nascimento');
+            if (document.getElementById('cpf').value === "") camposInvalidos.push('CPF');
+
+            if (camposInvalidos.length > 0) {
+                alert('Por favor, preencha os seguintes campos obrigatórios:\n\n- ' + camposInvalidos.join('\n- '));
+            } else {
+                // SUCESSO! Redireciona para a página de finalização.
+                //window.location.href = 'matricula-finalizacao.html';
+                window.location.href = "{% url 'matricula_finalizacao' %}";
+            }
+        });
+    </script>
+</body>
+</html>

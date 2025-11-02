@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrícula - High Flight English School</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="{% url 'index' %}" class="logo">
+                <div class="logo-image-wrapper">
+                    <img src="{% static 'img/logo.png' %}" alt="Logo" class="logo-img">
+                </div>
+                <span class="logo-text">High Flight<br>English School</span>
+            </a>
+            
+            <nav class="nav-menu">
+                <button class="menu-close">&times;</button>
+                <ul>
+                    <li><a href="{% url 'index' %}">Início</a></li>
+                    <li><a href="{% url 'cursos' %}">Cursos</a></li>
+                    <li><a href="{% url 'sobrenos' %}">Sobre Nós</a></li>
+                    <li><a href="{% url 'matricula' %}" class="active">Matrícula</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-right">
+                <a href="{% url 'login' %}" class="btn btn-outline">Entrar</a>
+                <button class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="enrollment-page-p2">
+        <div class="container">
+
+            <a href="#" class="admin-back-link" id="btn-voltar">
+                <i class="fas fa-arrow-left"></i> Voltar
+            </a>
+
+            <div class="enrollment-layout">
+
+                <div class="enrollment-form-col">
+                    <h2>Formulário de Matrícula</h2>
+                    <p class="form-subtitle">Preencha todas as informações para iniciar sua jornada na High Flight English School</p>
+
+                    <div class="form-box">
+                        <h3>Informações do Curso</h3>
+                        
+                        <form action="#" id="matricula-form">
+                            <div class="form-row">
+                                <div class="form-group flex-1">
+                                    <label for="curso">Curso Desejado*</label>
+                                    <select id="curso" name="curso" required>
+                                        <option value="" selected>Selecione um Curso</option>
+                                        <option value="Turma Presencial">Turma Presencial</option>
+                                        <option value="Turma Online">Turma Online</option>
+                                        <option value="Executivo Presencial">Executivo Presencial</option>
+                                        <option value="Executivo Online">Executivo Online</option>
+                                        <option value="VIP Presencial">VIP Presencial</option>
+                                        <option value="VIP Online">VIP Online</option>
+                                    </select>
+                                </div>
+                                <div class="form-group flex-1">
+                                    <label for="turno">Turno Preferido*</label>
+                                    <select id="turno" name="turno" required>
+                                        <option value="" selected>Selecione um Turno</option>
+                                        <option value="Manhã">Manhã (08:00 - 12:00)</option>
+                                        <option value="Tarde">Tarde (14:00 - 18:00)</option>
+                                        <option value="Noite">Noite (19:00 - 21:00)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Dias Disponíveis*</label>
+                                <div class="toggle-buttons">
+                                    <button type="button" class="toggle-btn">Domingo</button>
+                                    <button type="button" class="toggle-btn">Segunda</button>
+                                    <button type="button" class="toggle-btn">Terça</button>
+                                    <button type="button" class="toggle-btn">Quarta</button>
+                                    <button type="button" class="toggle-btn">Quinta</button>
+                                    <button type="button" class="toggle-btn">Sexta</button>
+                                    <button type="button" class="toggle-btn">Sábado</button>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group flex-1">
+                                    <label for="nivel">Como você considera o seu nível de Inglês?*</label>
+                                    <select id="nivel" name="nivel" required>
+                                        <option value="" selected>Selecione uma opção</option>
+                                        <option value="Iniciante">Acabei de Começar</option>
+                                        <option value="Basico">Sei o Básico</option>
+                                        <option value="Intermediario">Consigo Conversar</option>
+                                        <option value="Avancado">Avançado</option>
+                                    </select>
+                                </div>
+                                <div class="form-group flex-1">
+                                    <label for="objetivo">Qual o seu objetivo com o curso?*</label>
+                                    <select id="objetivo" name="objetivo" required>
+                                        <option value="" selected>Selecione uma opção</option>
+                                        <option value="Nenhum">Nenhuma Preferência</option>
+                                        <option value="Negocios">Inglês para Negócios</option>
+                                        <option value="Iniciantes">Inglês para Iniciantes</option>
+                                        <option value="Conversacao">Conversação em Inglês</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-nav-footer">
+                                <button type="submit" class="btn btn-primary btn-rect">Avançar</button>
+                            </div>
+
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+    <footer class="footer">
+        <div class="container">
+            
+            <div class="footer-col">
+                <h4>High Flight English School</h4>
+                <p>Sua jornada para a fluência em inglês começa aqui. Voe alto com nossos cursos especializados e metodologia comprovada.</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/p/High-Flight-English-School-Fernando-Prestes-SP-100057629761181" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="https://api.whatsapp.com/send?phone=5516997489206&text=Olá%21+Tenho+interesse+nos+cursos+da+High+Flight+English+School+e+gostaria+de+mais+informações." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <ul>
+                    <li><a href="{% url 'index' %}">Início</a></li>
+                    <li><a href="{% url 'cursos' %}">Nossos Cursos</a></li>
+                    <li><a href="{% url 'sobrenos' %}">Sobre Nós</a></li>
+                    <li><a href="{% url 'matricula' %}">Matrícula</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Contato</h4>
+                <p>
+                    (11) 3000-0000<br>
+                    (11) 99999-0000<br>
+                    contato@highflight.com<br>
+                    Rua das Palmeiras, 123<br>
+                    São Paulo, SP - 01234-567
+                </p>
+                <p>
+                    <strong>Horário de Funcionamento:</strong><br>
+                    Segunda a Sexta: 8h às 21h<br>
+                    Sábado: 8h às 18h<br>
+                    Domingo: 9h às 17h
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const navMenu = document.querySelector('.nav-menu');
+        const menuToggle = document.querySelector('.menu-toggle');
+        const menuClose = document.querySelector('.menu-close');
+
+        if (menuToggle) {
+            menuToggle.addEventListener('click', () => {
+                navMenu.classList.add('active');
+            });
+        }
+
+        if (menuClose) {
+            menuClose.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        }
+
+        const toggleButtons = document.querySelectorAll('.toggle-btn');
+        toggleButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                button.classList.toggle('active');
+            });
+        });
+
+        // --- 7. NOVO SCRIPT DE VALIDAÇÃO ---
+        const matriculaForm = document.getElementById('matricula-form');
+        
+        matriculaForm.addEventListener('submit', function(event) {
+            // Previne o envio padrão do formulário
+            event.preventDefault(); 
+            
+            let camposInvalidos = [];
+
+            // 1. Valida os Selects (agora com value="")
+            if (document.getElementById('curso').value === "") {
+                camposInvalidos.push('Curso Desejado');
+            }
+            if (document.getElementById('turno').value === "") {
+                camposInvalidos.push('Turno Preferido');
+            }
+            if (document.getElementById('nivel').value === "") {
+                camposInvalidos.push('Nível de Inglês');
+            }
+            if (document.getElementById('objetivo').value === "") {
+                camposInvalidos.push('Objetivo com o curso');
+            }
+
+            // 2. Valida os botões de Dias Disponíveis
+            const diasSelecionados = document.querySelectorAll('.toggle-btn.active').length;
+            if (diasSelecionados === 0) {
+                camposInvalidos.push('pelo menos um Dia Disponível');
+            }
+
+            // 3. Verifica se pode avançar
+            if (camposInvalidos.length > 0) {
+                // Se houver erros, mostra um alerta
+                alert('Por favor, preencha os seguintes campos obrigatórios:\n\n- ' + camposInvalidos.join('\n- '));
+            } else {
+                // Se tudo estiver OK, avança para a próxima página
+                //window.location.href = 'matricula-p2.html';
+                window.location.href = "{% url 'matricula_p2' %}";
+            }
+        });
+
+        //botão voltar para a página anterior de fato
+        document.getElementById('btn-voltar').addEventListener('click', function(event) {
+            event.preventDefault();
+            window.history.back();
+        });
+
+    </script>
+</body>
+</html>
